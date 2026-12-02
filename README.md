@@ -75,17 +75,7 @@ The big goal is reaching **max affection with every plant and every animal** in 
 
 ## Getting started
 
-1. Clone the repo:
-```bash
-   git clone https://github.com/betibean/whisperbough.git
-```
-2. Open the project folder with **Unity Hub**
-3. Let Unity import everything (the first time can take a little while)
-4. Open the main scene and press ▶️
-
-> Unity version: 6000.4.0b7
-
----
+This will be provided in the future!
 
 ## Roadmap
 
